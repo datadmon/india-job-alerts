@@ -23,7 +23,7 @@ Each CSV row has the board, posting date, title, company, locations, experience 
 
 1. Click **Use this template → Create a new repository** (public or private, your choice).
 2. Create a free [Apify](https://apify.com) account and copy your API token from **Console → Settings → Integrations**. In your new repository open **Settings → Secrets and variables → Actions → New repository secret**, name it `APIFY_TOKEN` and paste the token.
-3. Add the workflow: in your repository click **Add file → Create new file**, name it `.github/workflows/job-alerts.yml`, paste the contents of [`setup/job-alerts.yml`](setup/job-alerts.yml) and commit.
+3. The workflow is already in your copy at [`.github/workflows/job-alerts.yml`](.github/workflows/job-alerts.yml). If the **Actions** tab asks you to enable workflows, enable them.
 4. Edit [`config.json`](config.json) with your searches, then open **Actions → India job alerts → Run workflow** once to test it. From then on it runs every day at 08:00 IST.
 
 The first run delivers the jobs posted in the last three days (seven for the Instahyre example); every later run delivers only the jobs it has not delivered before.
