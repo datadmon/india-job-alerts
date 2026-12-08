@@ -77,11 +77,11 @@ A channel that fails is reported in the log; the jobs are still saved.
 
 ## What it costs
 
-The searches run on [Apify](https://apify.com) Actors that charge per job saved; there is no subscription, and Apify's free plan includes $5 of usage every month. Prices on 29 October 2026 (free plan):
+The searches run on [Apify](https://apify.com) Actors that charge per job saved; there is no subscription, and Apify's free plan includes $5 of usage every month. Prices on 8 December 2026 (free plan):
 
 | Board | Price |
 |---|---|
-| [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) | $0.002 per job (+$0.002 with descriptions); from 2 Nov 2026 $0.002 per job with the description included + $0.001 per run |
+| [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) | $0.005 per job, description included, + $0.001 per run (since 3 December 2026) |
 | [Hirist.tech Jobs Scraper](https://apify.com/data_daemon/hirist-jobs-scraper) | same as IIMJobs |
 | [Foundit Jobs Scraper](https://apify.com/data_daemon/foundit-jobs-scraper) | $0.0008 per job, description included, + $0.001 per run |
 | [Instahyre Jobs Scraper](https://apify.com/data_daemon/instahyre-jobs-scraper) | $0.0008 per job, description included, + $0.001 per run |
@@ -89,7 +89,7 @@ The searches run on [Apify](https://apify.com) Actors that charge per job saved;
 | [Shine Jobs Scraper](https://apify.com/data_daemon/shine-jobs-scraper) | $0.0008 per job, description included, + $0.001 per run |
 | [Unstop Scraper](https://apify.com/data_daemon/unstop-scraper) | $0.0015 per listing, description included, + $0.001 per run |
 
-The default four searches with about 25 new jobs each per day cost roughly **$0.13 a day, about $4 a month**, inside the free credit. Jobs skipped because you already received them are **never charged**. Check each Actor's pricing tab for current prices.
+The default four searches with about 25 new jobs each per day cost roughly **$0.29 a day, about $9 a month**, more than the $5 free credit; without the IIMJobs or the Hirist search it is about $5 a month, and a lower `maxJobs` on those two brings it down further. Jobs skipped because you already received them are **never charged**. Check each Actor's pricing tab for current prices.
 
 ## How "only new jobs" works
 
