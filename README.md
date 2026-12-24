@@ -77,7 +77,7 @@ A channel that fails is reported in the log; the jobs are still saved.
 
 ## What it costs
 
-The searches run on [Apify](https://apify.com) Actors that charge per job saved; there is no subscription, and Apify's free plan includes $5 of usage every month. Prices on 8 December 2026 (free plan):
+The searches run on [Apify](https://apify.com) Actors that charge per job saved; there is no subscription, and Apify's free plan includes $5 of usage every month. Prices on 24 December 2026 (free plan):
 
 | Board | Price |
 |---|---|
